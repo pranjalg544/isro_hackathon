@@ -1,0 +1,51 @@
+# ─────────────────────────────────────────────────────────────
+#  ISRO Hackathon — .gitignore
+# ─────────────────────────────────────────────────────────────
+
+# ── Python ───────────────────────────────────────────────────
+__pycache__/
+*.py[cod]
+*$py.class
+*.pyo
+*.pyd
+.Python
+*.egg
+*.egg-info/
+dist/
+build/
+.eggs/
+.venv/
+venv/
+env/
+.env
+
+# ── Jupyter ───────────────────────────────────────────────────
+.ipynb_checkpoints/
+
+# ── Model checkpoints (each ~280 MB — too large for GitHub) ──
+checkpoints/*.pth
+checkpoints/backup_original/
+
+# ── Raw satellite data (multi-GB GeoTIFF folders) ────────────
+R2F*/
+SEN1A*/
+
+# ── Preprocessed patches (2,000+ .npz files, ~GB total) ──────
+preprocessed/
+
+# ── Temporary / misc ─────────────────────────────────────────
+*.tmp
+temp_uploaded_patch.npz
+screenshots/
+Claude_extracted.txt
+
+# ── OS files ──────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ── IDE ───────────────────────────────────────────────────────
+.vscode/
+.idea/
+*.suo
+*.user
